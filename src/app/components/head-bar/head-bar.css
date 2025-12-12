@@ -1,0 +1,64 @@
+.head-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 36px;
+    background: linear-gradient(135deg, #D6DEDD, #BCCEC9); /* pastel doux */
+    border-bottom: 1px solid rgba(165, 159, 169, 0.2);
+    backdrop-filter: blur(14px) saturate(160%);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 6px 20px rgba(165, 159, 169, 0.3);
+    border-radius: 0 0 18px 18px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    background: linear-gradient(90deg, #A59FA9, #CFB8C0); /* texte pastel */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+h1.logo {
+    cursor: pointer;
+    transition: transform 200ms ease, opacity 200ms ease;
+}
+
+h1.logo:hover {
+    opacity: 0.95;
+    transform: scale(1.06);
+}
+
+.head-actions {
+    display: flex;
+    gap: 16px;
+}
+
+.head-actions button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #CFB8C0, #EBD7D6); /* rose poudré → nude */
+    color: #2c2c2c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(165, 159, 169, 0.25);
+    transition: transform 200ms ease, box-shadow 200ms ease, background 200ms ease;
+}
+
+.head-actions button:hover {
+    background: linear-gradient(135deg, #BCCEC9, #D6DEDD); /* bleu poudré au hover */
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 6px 18px rgba(165, 159, 169, 0.35);
+}

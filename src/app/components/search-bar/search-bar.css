@@ -1,0 +1,52 @@
+.search-container {
+    display: flex;
+    justify-content: center;
+    padding: 24px 28px;
+    background: linear-gradient(135deg, #D6DEDD, #EBD7D6);
+    border-radius: 24px;
+}
+
+.search {
+    padding: 12px 18px;
+    width: min(520px, 100%);
+    background: #BCCEC9;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #A59FA9;
+    box-shadow: 0 4px 12px rgba(165, 159, 169, 0.3);
+}
+
+.search fa-icon {
+    color: #A59FA9;
+    font-size: 18px;
+}
+
+input {
+    all: unset;
+    flex: 1;
+    color: #2c2c2c;
+    font-size: 15px;
+    letter-spacing: 0.01em;
+    font-family: 'Poppins', sans-serif;
+}
+
+.search button {
+    border-radius: 999px;
+    padding: 10px 16px;
+    min-width: 90px;
+    background: #CFB8C0;
+    color: #2c2c2c;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    border: none;
+    cursor: pointer;
+    transition: background 200ms ease, transform 200ms ease;
+}
+
+.search button:hover {
+    background: #A59FA9;
+    transform: translateY(-2px);
+}
